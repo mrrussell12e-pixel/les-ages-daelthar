@@ -216,6 +216,34 @@ body{min-height:100vh;background:radial-gradient(ellipse at 50% 0%,#20382b 0%,#1
 .preview{margin-top:36px;max-width:960px;border:1px solid #776644;border-radius:6px;box-shadow:0 24px 70px #0005}
 .card{max-width:660px;margin:32px auto 0;background:none;border:0;box-shadow:none;padding:20px 12px;color:#d9ceb5;font:italic 20px/1.7 Georgia,serif}.card:before{content:"◆";display:block;color:#b9a16b;font-size:12px;font-style:normal}.card p{margin:14px 0}
 @media(max-width:600px){.header-content{padding:0 14px;gap:8px}.brand{gap:8px}.logo{width:32px;height:32px;flex-shrink:0}.title{font-size:15px}.btn.primary{padding:10px 12px;font-size:12px}.hero{padding:40px 16px}.hero>p{font-size:11px;letter-spacing:.03em}.preview{margin-top:26px}.card{font-size:17px}}
+
+#loginBtn {
+    background: #1877F2;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 20px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: background 0.2s ease;
+}
+
+#loginBtn:hover {
+    background: #166FE5;
+}
+
+#loginBtn img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+
 </style>
 <link href="rose.svg" rel="icon" type="image/svg+xml"/>
 <meta content="1200" property="og:image:width"/>
@@ -238,7 +266,10 @@ body{min-height:100vh;background:radial-gradient(ellipse at 50% 0%,#20382b 0%,#1
 
 
 <nav>
-<button class="btn primary" id="loginBtn">Se connecter</button>
+<button class="btn primary" id="loginBtn">
+    <img src="logo_fb.png" alt="">
+    <span>Se connecter</span>
+</button>
 </nav>
 
 
